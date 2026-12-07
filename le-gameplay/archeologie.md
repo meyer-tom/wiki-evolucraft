@@ -102,7 +102,6 @@ Vous pouvez compléter les statues suivantes (consultez votre avancée via le `/
     <td>
       <p><mark style="color:white;"><strong>Casque du Kabuto</strong></mark></p>
       <p><mark style="color:white;"><strong>Plastron du Kabuto</strong></mark></p>
-      <p><mark style="color:white;"><strong>Épaulière Gauche du Kabuto</strong></mark></p>
       <p><mark style="color:white;"><strong>Jambière Gauche du Kabuto</strong></mark></p>
     </td>
     <td>
@@ -153,14 +152,36 @@ Vous pouvez compléter les statues suivantes (consultez votre avancée via le `/
   <tr>
     <td><mark style="color:blue;"><strong>Vase de Soissons</strong></mark></td>
     <td>
-      <p><mark style="color:white;"><strong>Base du Vase de Soissons</strong></mark></p>
+      <p><mark style="color:white;"><strong>Pot du Vase de Soissons</strong></mark></p>
       <p><mark style="color:white;"><strong>Poignée Droite du Vase de Soissons</strong></mark></p>
       <p><mark style="color:white;"><strong>Poignée Gauche du Vase de Soissons</strong></mark></p>
     </td>
     <td>
-      <p><mark style="color:white;"><strong>Base du Vase de Soissons</strong></mark></p>
       <p><mark style="color:white;"><strong>Socle du Vase de Soissons</strong></mark></p>
-      <p><mark style="color:white;"><strong>Pot du Vase de Soissons</strong></mark></p>
+      <p><mark style="color:white;"><strong>Base du Vase de Soissons</strong></mark></p>
+    </td>
+  </tr>
+  <tr>
+    <td><mark style="color:blue;"><strong>Faucheuse</strong></mark></td>
+    <td>
+      <p><mark style="color:white;"><strong>Socle de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Robe de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Capuche de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Crâne de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Droit de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Gauche de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Manche de Faux de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Lame de Faux de la Faucheuse</strong></mark></p>
+    </td>
+    <td>
+      <p><mark style="color:white;"><strong>Socle de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Robe de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Capuche de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Crâne de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Droit de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Gauche de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Manche de Faux de la Faucheuse</strong></mark></p>
+      <p><mark style="color:white;"><strong>Lame de Faux de la Faucheuse</strong></mark></p>
     </td>
   </tr>
   <tr>
@@ -176,6 +197,33 @@ Vous pouvez compléter les statues suivantes (consultez votre avancée via le `/
       <p><mark style="color:white;"><strong>Pierre du Bas d'Atlas</strong></mark></p>
       <p><mark style="color:white;"><strong>Bras Gauche d'Atlas</strong></mark></p>
       <p><mark style="color:white;"><strong>Jambe Gauche d'Atlas</strong></mark></p>
+    </td>
+  </tr>
+  <tr>
+    <td><mark style="color:purple;"><strong>Médecin de la Peste</strong></mark></td>
+    <td>
+      <p><mark style="color:white;"><strong>Socle du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bottes du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Manteau du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Ceinture du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Droit du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Gauche du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Chapeau du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Masque du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Canne du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Lanterne du Médecin de la Peste</strong></mark></p>
+    </td>
+    <td>
+      <p><mark style="color:white;"><strong>Socle du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bottes du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Manteau du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Ceinture du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Droit du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Gauche du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Chapeau du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Masque du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Canne du Médecin de la Peste</strong></mark></p>
+      <p><mark style="color:white;"><strong>Lanterne du Médecin de la Peste</strong></mark></p>
     </td>
   </tr>
   <tr>
@@ -195,6 +243,41 @@ Vous pouvez compléter les statues suivantes (consultez votre avancée via le `/
       <p><mark style="color:white;"><strong>Colonne Vertébrale du T-Rex</strong></mark></p>
       <p><mark style="color:white;"><strong>Pied Gauche du T-Rex</strong></mark></p>
       <p><mark style="color:white;"><strong>Pied Droit du T-Rex</strong></mark></p>
+    </td>
+  </tr>
+  <tr>
+    <td><mark style="color:red;"><strong>Wyvern</strong></mark></td>
+    <td>
+      <p><mark style="color:white;"><strong>Socle de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Crâne de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Mâchoire de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Cou de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Cage Thoracique de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Colonne Vertébrale de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bassin de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Queue de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Aile Droite de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Aile Gauche de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Droit de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Gauche de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Jambe Droite de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Jambe Gauche de Wyvern</strong></mark></p>
+    </td>
+    <td>
+      <p><mark style="color:white;"><strong>Socle de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Crâne de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Mâchoire de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Cou de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Cage Thoracique de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Colonne Vertébrale de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bassin de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Queue de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Aile Droite de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Aile Gauche de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Droit de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Bras Gauche de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Jambe Droite de Wyvern</strong></mark></p>
+      <p><mark style="color:white;"><strong>Jambe Gauche de Wyvern</strong></mark></p>
     </td>
   </tr>
 </table>

@@ -4,23 +4,35 @@ description: Retrouvez ici toutes les informations concernant les événements
 
 # 🎪 Les Événements
 
-**Les événements présentés ici sont exclusivement des événements récurrents, lancés automatiquement. Voici donc la liste des événements présents actuellement sur le serveur.**
+Retrouvez ici les **événements temporaires** actuellement disponibles ainsi que les **événements récurrents** lancés automatiquement sur le serveur.
 
-## 🍀 Événement Temporaire
+## 👁️ Événements Temporaires
 
-### <mark style="color:green;">💠 Lucky Blocks ! </mark>
+### L'Événement Black Friday
 
-Pour célébrer la <mark style="color:green;">**Saint-Patrick**</mark>, nous vous proposons de <mark style="color:green;">**tenter votre chance**</mark> avec les <mark style="color:green;">**lucky blocks**</mark> afin d’obtenir de <mark style="color:green;">**nombreuses récompenses**</mark>, allant d’<mark style="color:green;">**items très recherchés**</mark> à une <mark style="color:green;">**humiliation dans le chat public**</mark> !
+Récupérez une **récompense gratuite quotidienne**, progressez dans les **paliers individuels et communautaires** et découvrez les offres spéciales de l'événement.
 
-Ce système met à l’épreuve votre <mark style="color:green;">**chance**</mark> et votre <mark style="color:green;">**patiente**</mark>, tout en apportant une touche de <mark style="color:green;">**fun et de GAMBLING**</mark> au jeu !
+[**Découvrir l'Événement Black Friday →**](black-friday.md)
 
-Pour plus d’informations, nous vous invitons à consulter la <mark style="color:green;">**page dédiée**</mark> à cette <mark style="color:green;">**fonctionnalité temporaire**</mark> : [<mark style="color:green;">**🎲 Lucky Block 🎲**</mark>](https://wiki.evolucraft.fr/le-gameplay/lucky-block)
+### L'Événement Maudit
 
-{% hint style="warning" %}
-Cet événement est **temporaire** et sera retiré à la fin de la période du Saint-Patrick 🍀.
-{% endhint %}
+Récupérez des **Écus Maudits** grâce aux fouilles archéologiques, au Chaudron magique et au Donjon Maudit, puis dépensez-les dans la boutique de l'événement.
+
+[**Découvrir l'Événement Maudit →**](evenement-maudit.md)
 
 ## 🔄 Événements Récurrents
+
+### <mark style="color:green;">💠 Piñata 🎊</mark>
+
+**⏰ Tout les 3 heures entre 9h et 21h tous les jours** _(3H AM GMT-4 à 3H PM GMT-4🍁)_
+
+La <mark style="color:green;">**Piñata**</mark> est une activité qui consiste à <mark style="color:green;">**frapper une piñata dans le monde de Pâques**</mark> pendant une durée de <mark style="color:green;">**5 minutes après apparition**</mark>. Celle-ci apparaît aux <mark style="color:green;">**horaires annoncés**</mark>, et votre objectif est de la frapper autant de fois que possible afin de récolter des <mark style="color:green;">**œufs en chocolat**</mark> 🥚. La quantité de récompenses obtenues peut également augmenter en fonction des <mark style="color:green;">**améliorations réalisées dans votre incubateur**</mark> !
+
+{% hint style="warning" %}
+⚠️ **Attention :** Chaque coup porté à la <mark style="color:green;">**piñata**</mark> ne rapporte pas systématiquement des <mark style="color:green;">**œufs en chocolat**</mark>. Un <mark style="color:green;">**cooldown**</mark> est appliqué entre chaque coup afin de limiter les abus liés aux CPS (clique par seconde). Cette restriction s'applique <mark style="color:green;">**quel que soit l'item tenu en main**</mark> pour frapper la piñata.
+{% endhint %}
+
+<figure><img src="../.gitbook/assets/Evenement/Pinata.png" alt=""><figcaption><strong>Aperçu de la <mark style="color:green;">Piñata</mark></strong></figcaption></figure>
 
 ### <mark style="color:green;">💠 Farm Boost 💱</mark>
 
@@ -58,7 +70,6 @@ Pour participer aux enchères, vous devez avoir au minimum <mark style="color:gr
 * <mark style="color:green;">**Pêche commune**</mark> → <mark style="color:green;">Tous les poissons de rareté</mark> <mark style="color:green;"></mark><mark style="color:green;">**Commune**</mark> donnent 1 point.
 * <mark style="color:yellow;">**Pêche rare**</mark> → <mark style="color:yellow;">Tous les poissons de rareté</mark> <mark style="color:yellow;"></mark><mark style="color:yellow;">**Rare**</mark> donnent 1 point.
 * <mark style="color:blue;">**Pêche épique**</mark> → <mark style="color:blue;">Tous les poissons de rareté</mark> <mark style="color:blue;"></mark><mark style="color:blue;">**Épique**</mark> donnent 1 point.
-* <mark style="color:purple;">**Pêche légendaire**</mark> → <mark style="color:purple;">Tous les poissons de rareté</mark> <mark style="color:purple;"></mark><mark style="color:purple;">**Légendaire**</mark> donnent 1 point.
 
 {% hint style="warning" %}
 Cet événement ne comptabilise pas vos poissons si vous pêchez dans le monde New World.

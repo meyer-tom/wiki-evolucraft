@@ -77,7 +77,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
 
 <table>
 <tr>
-    <th><strong>Nom de l'Armes 🏷️</strong></th>
+    <th><strong>Nom de l'Arme 🏷️</strong></th>
     <th><strong>Rareté ou Collection 🌟</strong></th>
     <th><strong>Statistiques 📊</strong></th>
     <th><strong>Effets ✨</strong></th>
@@ -135,15 +135,15 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td><mark style="color:red;">Poing de la tristesse</mark></td>
     <td><mark style="color:red;">Mythique</mark></td>
     <td>
-     <p><mark style="color:red;">🗡️ Force +60</mark></p>
+     <p><mark style="color:red;">🗡️ Force +69</mark></p>
     </td>
-    <td><mark style="color:red;"><strong>Coup double 💥</strong></mark> ▸ <mark style="color:red;">5%</mark> de chance de <mark style="color:red;">doubler les dégât</mark></td>
+    <td><mark style="color:red;"><strong>Coup double 💥</strong></mark> ▸ <mark style="color:red;">6%</mark> de chance de <mark style="color:red;">doubler les dégât</mark></td>
     <td>
      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-machines/forge#armes-mythiques"><mark style="color:green;">Forge 🔨</mark></a></p>
     </td>
   </tr>
   <tr>
-    <td><mark style="color:green;">Poing de la sérenité</mark></td>
+    <td><mark style="color:green;">Poing de la sérénité</mark></td>
     <td><mark style="color:green;">Commun</mark></td>
     <td>
      <p><mark style="color:red;">🗡️️ Force +5</mark></p>
@@ -198,8 +198,8 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td><mark style="color:red;">Poing de la sérénité</mark></td>
     <td><mark style="color:red;">Mythique</mark></td>
     <td>
-     <p><mark style="color:red;">🗡️ Force +60</mark></p>
-     <p><mark style="color:blue;">🏃‍♂️ Vitesse +25</mark></td></p>
+     <p><mark style="color:red;">🗡️ Force +69</mark></p>
+     <p><mark style="color:blue;">🏃‍♂️ Vitesse +30</mark></td></p>
     </td>
     <td><mark style="color:green;">Aucun Effet</mark> Supplémentaire ❌</td>
     <td>
@@ -262,8 +262,8 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td><mark style="color:red;">Poing de la colère</mark></td>
     <td><mark style="color:red;">Mythique</mark></td>
     <td>
-     <p><mark style="color:red;">🗡️ Force +60</mark></p>
-     <p><mark style="color:orange;">💀 Dégât Critique +26</mark></p>
+     <p><mark style="color:red;">🗡️ Force +69</mark></p>
+     <p><mark style="color:orange;">💀 Dégât Critique +30</mark></p>
     </td>
     <td><mark style="color:green;">Aucun Effet</mark> Supplémentaire ❌</td>
     <td>
@@ -276,7 +276,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
 
 <table>
 <tr>
-    <th><strong>Nom de l'Armes 🏷️</strong></th>
+    <th><strong>Nom de l'Arme 🏷️</strong></th>
     <th><strong>Rareté ou Collection 🌟</strong></th>
     <th><strong>Statistiques 📊</strong></th>
     <th><strong>Effets ✨</strong></th>
@@ -324,7 +324,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td><mark style="color:purple;">Poing de la persévérance</mark></td>
     <td><mark style="color:purple;">Légendaire</mark></td>
     <td>
-     <p><mark style="color:red;">🗡️ Force +15</mark></p>
+     <p><mark style="color:red;">🗡️ Force +45</mark></p>
      <p><mark style="color:orange;">💀 Dégât Critique +22</mark></p>
     </td>
     <td><mark style="color:green;">Aucun Effet</mark> Supplémentaire ❌</td>
@@ -386,7 +386,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td><mark style="color:purple;">Poing de la persévérance Shiny</mark></td>
     <td><mark style="color:purple;">Légendaire ✨</mark></td>
     <td>
-     <p><mark style="color:red;">🗡️ Force +15</mark></p>
+     <p><mark style="color:red;">🗡️ Force +45</mark></p>
      <p><mark style="color:orange;">💀 Dégât Critique +22</mark></p>
     </td>
     <td><mark style="color:green;">Aucun Effet</mark> Supplémentaire ❌</td>
@@ -408,11 +408,15 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
   </tr>
 </table>
 
-### 🔸 <mark style="color:green;">**Armes des Évènements**</mark>
+### 🔸 <mark style="color:green;">**Armes des Événements**</mark>
+
+{% hint style="warning" %}
+Les armes d'événement **ne peuvent pas être forgées**. Seules les **armes de packs** et certaines **armes de récompenses de donjon** sont compatibles avec la [Forge 🔨](https://wiki.evolucraft.fr/le-gameplay/les-machines/forge).
+{% endhint %}
 
 <table>
 <tr>
-    <th><strong>Nom de l'Armes 🏷️</strong></th>
+    <th><strong>Nom de l'Arme 🏷️</strong></th>
     <th><strong>Rareté ou Collection 🌟</strong></th>
     <th><strong>Statistiques 📊</strong></th>
     <th><strong>Effets ✨</strong></th>
@@ -449,7 +453,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#draconique"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-draconique"><mark style="color:orange;">Caisse Draconique 🐉</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
@@ -459,11 +463,11 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
      <p><mark style="color:red;">🗡️ Force +20</mark></p>
      <p><mark style="color:orange;">💀 Dégât Critique +5</mark></p>
     </td>
-    <td><mark style="color:blue;"><strong>Bonus Dégâts 💢</strong></mark> ▸ <mark style="color:blue;">+5% de dégâts</mark> dans les donjons <mark style="color:blue;">abyssales</mark></td>
+    <td><mark style="color:blue;"><strong>Bonus Dégâts 💢</strong></mark> ▸ <mark style="color:blue;">+5% de dégâts</mark> dans les donjons <mark style="color:blue;">abyssaux</mark></td>
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#abyssal"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-abyssal"><mark style="color:blue;">Caisse Abyssale 🌊</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
@@ -477,7 +481,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#halloween"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-halloween"><mark style="color:orange;">Caisse Halloween 🎃</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
@@ -491,7 +495,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#givree"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-givree"><mark style="color:blue;">Caisse Givrée ❄️</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
@@ -505,7 +509,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#st-valentin"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-saint-valentin"><mark style="color:red;">Caisse Saint-Valentin 💕</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
@@ -519,14 +523,14 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#paques"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-paques"><mark style="color:yellow;">Caisse Pâques 🥚</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
     <td><mark style="color:blue;">Poing Summer</mark></td>
     <td><mark style="color:blue;">Summer</mark></td>
     <td>
-     <p><mark style="color:red;">🗡️ Force +49</mark></p>
+     <p><mark style="color:red;">🗡️ Force +43</mark></p>
      <p><mark style="color:orange;">💀 Dégât Critique +19</mark></p>
      <p><mark style="color:blue;">🏃‍♂️ Vitesse +2</mark></td></p>
     </td>
@@ -534,7 +538,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#summer-2025"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-summer"><mark style="color:blue;">Caisse Summer 🏖️</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
@@ -548,7 +552,7 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#halloween-2025"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-lune-de-sang"><mark style="color:red;">Caisse Lune de Sang 🩸</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr> 
   <tr>
@@ -558,11 +562,11 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
      <p><mark style="color:red;">🗡️ Force +47</mark></p>
      <p><mark style="color:orange;">💀 Dégât Critique +21</mark></p>
     </td>
-    <td><mark style="color:red;"><strong>Bonus Dégâts 💢</strong></mark> ▸ <mark style="color:red;">+5% de dégâts</mark> dans les donjons <mark style="color:red;">caverne glaciale</mark> et <mark style="color:red;">laboratoire glaciale</mark></td>
+    <td><mark style="color:red;"><strong>Bonus Dégâts 💢</strong></mark> ▸ <mark style="color:red;">+5% de dégâts</mark> dans les donjons <mark style="color:red;">caverne glaciale</mark> et <mark style="color:red;">laboratoire glacial</mark></td>
     <td>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/marche-noir#Noel-2025"><mark style="color:green;">Marché Noir 🧥</mark></a></p>
       <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-pain-depice"><mark style="color:red;">Caisse Pain d'épice 🍪</mark></a></p>
-      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Armes Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
+      <p>▸ <a href="https://wiki.evolucraft.fr/le-gameplay/lucky-block"><mark style="color:gold;">Arme Aléatoire via les Lucky Blocks Gold🎲</mark></a></p>
     </td>
   </tr>
   <tr>
@@ -591,5 +595,104 @@ Effectuez plusieurs frappes rapides et enfin frappez votre cible avec un coup fi
     <p>► <a href="#"><mark style="color:green;">Arme Aléatoire Pâques 2026</mark></a></p>
   </td>
 </tr>
+  </tr>
+  <tr>
+    <td><mark style="color:orange;">Lame Élémentale du Titan</mark></td>
+    <td><mark style="color:orange;">Elementals</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +56</mark></p>
+     <p><mark style="color:red;">❤️ Vie +135</mark></p>
+     <p><mark style="color:blue;">🛡️ Défense +10</mark></p>
+    </td>
+    <td><mark style="color:orange;">Bonus Dégâts 💢</mark> ▸ <mark style="color:orange;">+5% de dégâts</mark> dans les donjons <mark style="color:orange;">élémentaux (Avatar)</mark></td>
+    <td>▸ <mark style="color:orange;">Arme de Classe Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-elementaire"><mark style="color:orange;">Caisse Élémentaire 🔥❄️🪨</mark></a>)</td>
+  </tr>
+  <tr>
+    <td><mark style="color:orange;">Faux Élémentale de l'Ombre</mark></td>
+    <td><mark style="color:orange;">Elementals</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +60</mark></p>
+     <p><mark style="color:orange;">💀 Dégâts Critiques +31</mark></p>
+     <p><mark style="color:red;">🥊 Chance de Critique +16</mark></p>
+    </td>
+    <td><mark style="color:orange;">Bonus Dégâts 💢</mark> ▸ <mark style="color:orange;">+5% de dégâts</mark> dans les donjons <mark style="color:orange;">élémentaux (Avatar)</mark></td>
+    <td>▸ <mark style="color:orange;">Arme de Classe Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-elementaire"><mark style="color:orange;">Caisse Élémentaire 🔥❄️🪨</mark></a>)</td>
+  </tr>
+  <tr>
+    <td><mark style="color:orange;">Sceptre Élémental de l'Avatar</mark></td>
+    <td><mark style="color:orange;">Elementals</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +56</mark></p>
+     <p><mark style="color:yellow;">🧪 Mana +80</mark></p>
+     <p><mark style="color:blue;">✨ Régénération de Mana +1</mark></p>
+    </td>
+    <td><mark style="color:orange;">Bonus Dégâts 💢</mark> ▸ <mark style="color:orange;">+5% de dégâts</mark> dans les donjons <mark style="color:orange;">élémentaux (Avatar)</mark></td>
+    <td>▸ <mark style="color:orange;">Arme de Classe Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-elementaire"><mark style="color:orange;">Caisse Élémentaire 🔥❄️🪨</mark></a>)</td>
+  </tr>
+  <tr>
+   <td><mark style="color:orange;">Épée Élémentale du Guerrier</mark></td>
+   <td><mark style="color:orange;">Elementals</mark></td>
+   <td>
+    <p><mark style="color:red;">🗡️ Force +56</mark></p>
+    <p><mark style="color:red;">❤️ Vie +75</mark></p>
+    <p><mark style="color:orange;">💀 Dégâts Critiques +19</mark></p>
+   </td>
+   <td><mark style="color:orange;">Bonus Dégâts 💢</mark> ▸ <mark style="color:orange;">+5% de dégâts</mark> dans les donjons <mark style="color:orange;">élémentaux (Avatar)</mark></td>
+   <td>▸ <mark style="color:orange;">Arme de Classe Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-elementaire"><mark style="color:orange;">Caisse Élémentaire 🔥❄️🪨</mark></a>)</td>
+ </tr>
+  <tr>
+    <td><mark style="color:purple;">Lame Maudite du Titan</mark></td>
+    <td><mark style="color:purple;">Maudite</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +62</mark></p>
+     <p><mark style="color:red;">❤️ Vie +150</mark></p>
+     <p><mark style="color:blue;">🛡️ Défense +12</mark></p>
+    </td>
+    <td><strong><mark style="color:purple;">Aucun Effet</mark> Supplémentaire ❌</strong></td>
+    <td>▸ <mark style="color:purple;">Arme de Classe Maudite Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite"><mark style="color:purple;">Caisse Maudite 👁️</mark></a>)</td>
+  </tr>
+  <tr>
+    <td><mark style="color:purple;">Arc Maudit du Chasseur</mark></td>
+    <td><mark style="color:purple;">Maudite</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +62</mark></p>
+     <p><mark style="color:orange;">💀 Dégâts Critiques +22</mark></p>
+     <p><mark style="color:cyan;">🏃‍♂️ Vitesse +12</mark></p>
+    </td>
+    <td><strong><mark style="color:purple;">Aucun Effet</mark> Supplémentaire ❌</strong></td>
+    <td>▸ <mark style="color:purple;">Arme de Classe Maudite Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite"><mark style="color:purple;">Caisse Maudite 👁️</mark></a>)</td>
+  </tr>
+  <tr>
+    <td><mark style="color:purple;">Sceptre Maudit de l'Ombre</mark></td>
+    <td><mark style="color:purple;">Maudite</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +62</mark></p>
+     <p><mark style="color:yellow;">🧪 Mana +95</mark></p>
+     <p><mark style="color:blue;">✨ Régénération de Mana +2</mark></p>
+    </td>
+    <td><strong><mark style="color:purple;">Aucun Effet</mark> Supplémentaire ❌</strong></td>
+    <td>▸ <mark style="color:purple;">Arme de Classe Maudite Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite"><mark style="color:purple;">Caisse Maudite 👁️</mark></a>)</td>
+  </tr>
+  <tr>
+    <td><mark style="color:purple;">Faux Maudite du Spectre</mark></td>
+    <td><mark style="color:purple;">Maudite</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +66</mark></p>
+     <p><mark style="color:orange;">💀 Dégâts Critiques +36</mark></p>
+     <p><mark style="color:red;">🥊 Chance de Critique +18</mark></p>
+    </td>
+    <td><strong><mark style="color:purple;">Aucun Effet</mark> Supplémentaire ❌</strong></td>
+    <td>▸ <mark style="color:purple;">Arme de Classe Maudite Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite"><mark style="color:purple;">Caisse Maudite 👁️</mark></a>)</td>
+  </tr>
+  <tr>
+    <td><mark style="color:purple;">Épée Maudite du Revenant</mark></td>
+    <td><mark style="color:purple;">Maudite</mark></td>
+    <td>
+     <p><mark style="color:red;">🗡️ Force +62</mark></p>
+     <p><mark style="color:red;">❤️ Vie +85</mark></p>
+     <p><mark style="color:orange;">💀 Dégâts Critiques +22</mark></p>
+    </td>
+    <td><strong><mark style="color:purple;">Aucun Effet</mark> Supplémentaire ❌</strong></td>
+    <td>▸ <mark style="color:purple;">Arme de Classe Maudite Aléatoire</mark> (<a href="https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-maudite"><mark style="color:purple;">Caisse Maudite 👁️</mark></a>)</td>
   </tr>
 </table>

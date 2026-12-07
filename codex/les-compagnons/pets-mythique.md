@@ -141,10 +141,10 @@ description: Retrouvez ici toute la liste des compagnons mythiques dans le serve
       <p><mark style="color:red;"><strong>Niv. 20</strong></mark> → <mark style="color:red;"><strong>+20%</strong></mark> sur la vente d'<mark style="color:red;"><strong>or</strong></mark> au /shop</p>
     </td>
     <td>
-      <p> * lucky block gold (Evènement Saint-Patrick​🍀​)</p>
+      <p> * Lucky Block Gold (Evènement Saint-Patrick​🍀​)</p>
     </td>
   </tr>
-   <tr>
+  <tr>
     <td align="center"><mark style="color:red;"><strong>Sunny</strong></mark></td>
     <td><figure><img src="../../.gitbook/assets/Les_Compagnons/Items/Mythique/sunny.png" alt=""></figure></td>
     <td>
@@ -155,7 +155,8 @@ description: Retrouvez ici toute la liste des compagnons mythiques dans le serve
       <p><mark style="color:red;"><strong>Niv. 20</strong></mark> → <mark style="color:red;"><strong>+15%</strong></mark> d'exp pour les <mark style="color:red;"><strong> Classes</strong></mark></p>
     </td>
     <td>
-      <p> * Œuf de famillier (Caisse summer 2026🏖️)</p>
+      <p> * Œuf de familier (Caisse Aquatique 🌊)</p>
+      <p> * Récompenses de Donjon Infini ♾️</p>
     </td>
   </tr>
 </table>

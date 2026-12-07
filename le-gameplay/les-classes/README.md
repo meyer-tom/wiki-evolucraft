@@ -22,7 +22,7 @@ Nous vous invitons à lire cette page du wiki expliquant le <mark style="color:g
 
 ## <mark style="color:green;">💠 Quelles sont les classes disponibles sur le serveur ? 🧐</mark>
 
-Sur le serveur Évolucraft, il existe <mark style="color:green;">**22 classes**</mark> distinctes avec <mark style="color:green;">3 types de gameplay</mark> disponibles (<mark style="color:green;">Tank</mark>, <mark style="color:green;">Soutien</mark> et <mark style="color:green;">DPS</mark>) :
+Sur le serveur Évolucraft, il existe <mark style="color:green;">**23 classes**</mark> distinctes avec <mark style="color:green;">3 types de gameplay</mark> disponibles (<mark style="color:green;">Tank</mark>, <mark style="color:green;">Soutien</mark> et <mark style="color:green;">DPS</mark>) :
 
 ### 🟩 <mark style="color:green;">Classes Communes</mark>
 
@@ -37,7 +37,7 @@ Sur le serveur Évolucraft, il existe <mark style="color:green;">**22 classes**<
 * [<mark style="color:yellow;">**Assassin 🗡️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/assassin) : Maîtres de l'ombre, spécialisés dans les attaques furtives et les éliminations rapides. _(DPS)_
 * [<mark style="color:yellow;">**Paladin 🛡️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/paladin) : Chevaliers sacrés combattant au nom de la justice, purifiant les forces du malin. _(Tanks)_
 * [<mark style="color:yellow;">**Élémentaliste 🌬️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/elementaliste) : Maîtres des éléments primordiaux, manipulant le feu, le vent, l'eau et la terre. Aussi versatile que puissant. _(DPS)_
-* [<mark style="color:yellow;">**Chevalier des glaces ❄️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/chevalier-des-glaces) : Chevalier maniant le givre paralysant ses ennemis dans le froid et refroidissant leurs ardeur. _(DPS)_
+* [<mark style="color:yellow;">**Chevalier des glaces ❄️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/chevalier-des-glaces) : Chevalier maniant le givre paralysant ses ennemis dans le froid et refroidissant leurs ardeur. _(Tanks)_
 * [<mark style="color:yellow;">**Barbare 🪓**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/barbare) : Barbare au courroux sauvage brisant ses ennemis d'un coup furieux sous sa rage déchaînée. _(Tanks)_
 
 ### 🟦 <mark style="color:blue;">Classes Épiques</mark>
@@ -57,8 +57,9 @@ Sur le serveur Évolucraft, il existe <mark style="color:green;">**22 classes**<
 * [<mark style="color:purple;">**Samouraï 🥷**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/samourai) : Guerrier d'honneur et de discipline maître de la lame et du silence, le samouraï fauche ses ennemis avec grâce et précision. _(DPS)_
 * [<mark style="color:purple;">**Chasseur de Phénix 💥**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/chasseur-de-phenix) : Maîtes des flammes éternelles, le Chasseur de Phénix puise sa force dans la renaissance et le feu sacré. _(DPS)_
 
-### 🟥 <mark style="color:red;">Classe Mythique</mark>
+### 🟥 <mark style="color:red;">Classes Mythiques</mark>
 * [<mark style="color:red;">**Chevalier de la mort ☠️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/chevalier-de-la-mort) : Guerrier hanté, serviteur de la mort, maniant la corruption et la magie noire, il inspire la terreur. _(Tanks)_
+* [<mark style="color:red;">**Avatar ☄️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-classes/avatar) : Maîtrise le feu, la glace et la terre, changeant d'élément à la volée pour adapter son combo à chaque situation. _(DPS)_
 
 ## <mark style="color:green;">💠 Que signifient les avantages statistiques ? 👨‍🔬</mark>
 
@@ -181,11 +182,11 @@ Passez votre curseur sur la <mark style="color:green;">compétence</mark> ou le 
 | Compétence                                   | Cartes requises                        | Prix                                           | Niveau de classe                |
 | -------------------------------------------- | -------------------------------------- | ---------------------------------------------- | ------------------------------- |
 | <mark style="color:red;">**Passif**</mark>  | <mark style="color:red;">**1**</mark>  | <mark style="color:red;">**400 000 💰**</mark> | <mark style="color:red;">**Niveau 5**</mark>   |
-| <mark style="color:red;">**1**</mark>       | <mark style="color:red;">**1**</mark>  | <mark style="color:red;">**1 200 000**</mark>  | <mark style="color:red;">**Niveau 10**</mark>  |
-| <mark style="color:red;">**2**</mark>       | <mark style="color:red;">**2**</mark>  | <mark style="color:red;">**3 600 000**</mark>  | <mark style="color:red;">**Niveau 15**</mark>  |
-| <mark style="color:red;">**3**</mark>       | <mark style="color:red;">**4**</mark>  | <mark style="color:red;">**10 800 000**</mark> | <mark style="color:red;">**Niveau 20**</mark>  |
-| <mark style="color:red;">**4**</mark>       | <mark style="color:red;">**8**</mark>  | <mark style="color:red;">**32 400 000**</mark> | <mark style="color:red;">**Niveau 30**</mark>  |
-| <mark style="color:red;">**5**</mark>       | <mark style="color:red;">**16**</mark> | <mark style="color:red;">**97 200 000**</mark> | <mark style="color:red;">**Niveau 40**</mark>  |
+| <mark style="color:red;">**1**</mark>       | <mark style="color:red;">**1**</mark>  | <mark style="color:red;">**1 200 000 💰**</mark>  | <mark style="color:red;">**Niveau 10**</mark>  |
+| <mark style="color:red;">**2**</mark>       | <mark style="color:red;">**1**</mark>  | <mark style="color:red;">**3 600 000 💰**</mark>  | <mark style="color:red;">**Niveau 15**</mark>  |
+| <mark style="color:red;">**3**</mark>       | <mark style="color:red;">**3**</mark>  | <mark style="color:red;">**10 800 000 💰**</mark> | <mark style="color:red;">**Niveau 20**</mark>  |
+| <mark style="color:red;">**4**</mark>       | <mark style="color:red;">**6**</mark>  | <mark style="color:red;">**32 400 000 💰**</mark> | <mark style="color:red;">**Niveau 30**</mark>  |
+| <mark style="color:red;">**5**</mark>       | <mark style="color:red;">**14**</mark> | <mark style="color:red;">**97 200 000 💰**</mark> | <mark style="color:red;">**Niveau 40**</mark>  |
 
 ### <mark style="color:blue;">🔸 Installer des compétences/passifs 🔧</mark>
 

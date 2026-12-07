@@ -36,7 +36,7 @@ La <mark style="color:green;">clé</mark> de la Caisse Vote s'obtient en <mark s
 | <mark style="color:green;">**5.000💰**</mark>                                                                                                                                        | **4,22%**                   |
 | <mark style="color:green;">**10.000💰**</mark>                                                                                                                                       | **4,22%**                   |
 | <mark style="color:green;">**10 Gemmes 💎**</mark>                                                                                                                                   | **4,22%**                   |
-| <mark style="color:green;">**Spawner Aléatoire**</mark>                                                                                                                              | **4,22%**                   |
+| <mark style="color:green;">**Spawner Aléatoire**</mark> _(Vache / Mouton / Cochon / Poulet)_                                                                                                                             | **4,22%**                   |
 | <mark style="color:green;">**Booster Aléatoire de 10% pendant 30 minutes**</mark>                                                                                                    | **4,21%**                   |
 | <mark style="color:green;">**Pierre de Téléportation Commune**</mark>                                                                                                                 | **4,21%**                   |
 | <mark style="color:green;">**2 000 XP sur un Métier Aléatoire**</mark>                                                                                                               | **4,21%**                   |
@@ -114,7 +114,7 @@ La <mark style="color:green;">clé</mark> de la Caisse Émeraude s'obtient en l'
 | <mark style="color:green;">**Sceptre en Émeraude**</mark>                                        | **5,55%**                   |
 | <mark style="color:green;">**Oeuf de Familier**</mark> _(20% de chance d'avoir la version Shiny)_          | **5,55%**                   |
 | <mark style="color:green;">**300.000💰**</mark>                                                  | **5,55%**                   |
-| <mark style="color:green;">**Spawner Aléatoire**</mark>                                          | **5,55%**                   |
+| <mark style="color:green;">**Spawner Aléatoire**</mark> _(Zombie / Squelette / Creeper)_                                         | **5,55%**                   |
 | <mark style="color:green;">**Booster Aléatoire de 25% pendant 1H**</mark>                        | **5,55%**                   |
 | <mark style="color:green;">**Carte de Classe Aléatoire**</mark>                                  | **5,55%**                   |
 | <mark style="color:green;">**Pierre de Téléportation**</mark>                                    | **5,55%**                   |
@@ -146,14 +146,14 @@ La <mark style="color:green;">clé</mark> de la Caisse Rubis s'obtient en l'ache
 | <mark style="color:red;">**Oeuf de Familier**</mark> _(20% de chance d'avoir la version Shiny)_                                                    | **5,82%**                   |
 | <mark style="color:red;">**Coffre Rubis**</mark>                                                                                         | **5,82%**                   |
 | <mark style="color:red;">**800.000**</mark>**💰**                                                                                        | **5,82%**                   |
-| <mark style="color:red;">**Spawner Aléatoire**</mark>                                                                                    | **5,82%**>                  |
+| <mark style="color:red;">**Spawner Aléatoire**</mark> _( Blaze / Enderman)_                                                                                   | **5,82%**>                  |
 | <mark style="color:red;">**Booster Aléatoire de 50% pendant 1H**</mark>                                                                  | **5,82%**                   |
 | <mark style="color:red;">**Cartes de Classe Aléatoire**</mark>                                                                           | **5,82%**                   |
 | <mark style="color:red;">**Pierre de Téléportation**</mark>                                                                              | **5,82%**                   |
 | <mark style="color:red;">**3 Parchemins d'Aventure Expert**</mark>                                                                       | **5,82%**                   |
 | <mark style="color:red;">**3 Bonbons au Raisin**</mark>                                                                                  | **5,82%**                   |
 | <mark style="color:red;">**2 Clés Rubis**</mark>                                                                                         | **5,82%**                   |
-| [<mark style="color:red;">**Grade Héros ⚜️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-grades#heros) _(Sur la version version)_ | **1%**                      |
+| [<mark style="color:red;">**Grade Héros ⚜️**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-grades#heros) _(Sur cette version)_ | **1%**                      |
 
 ### 🔸 <mark style="color:yellow;">Caisse Jackpot 🎰</mark>
 
@@ -176,10 +176,10 @@ Pour savoir **<mark style="color:green;"><strong>comment obtenir des jetons</str
 | <mark style="color:yellow;">**Plastron Légendaire**</mark>                                          | **11,1%**                   |
 | <mark style="color:yellow;">**Pantalon Légendaire**</mark>                                          | **11,1%**                   |
 | <mark style="color:yellow;">**Bottes Légendaire**</mark>                                            | **11,1%**                   |
-| <mark style="color:yellow;">**Armes de classe Aléatoire**</mark>                                    | **11,1%**                   |
+| <mark style="color:yellow;">**Armes de classe Aléatoire**</mark> _(20% de chance d'avoir la version Shiny)_          | **11,1%**                   |
 | <mark style="color:yellow;">**Carte de classe Légendaire**</mark>                                   | **11,1%**                   |
 | <mark style="color:yellow;">**Oeuf de Familier Légendaire**</mark> _(20% de chance d'avoir la version Shiny)_ | **11,1%**                   |
-| <mark style="color:yellow;">**Spawner Aléatoire**</mark>                                            | **11,1%**                   |
+| <mark style="color:yellow;">**Spawner Aléatoire**</mark> _(Guardien / Golem)_                                           | **11,1%**                   |
 | <mark style="color:yellow;">**Booster Aléatoire de 100% pendant 1H**</mark>                         | **11,2%**                   |
 
 ## 💠 <mark style="color:green;">Les caisses événementielles ⛄</mark>
@@ -198,7 +198,7 @@ Vous pouvez y accèder à cette zone via le `/codex` si vous l'avez au minimum v
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse Draconique s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark>.
+La clé de la Caisse Draconique s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>.
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -214,7 +214,7 @@ La clé de la Caisse Draconique s'obtient grâce à <mark style="color:green;">l
 | <mark style="color:orange;">**Oeuf de Familier Draconique**</mark>               | **5,55%**                   |
 | <mark style="color:orange;">**Cosmétique Aléatoire**</mark>                      | **5,55%**                   |
 | <mark style="color:orange;">**1.000.000💰**</mark>                               | **5,55%**                   |
-| <mark style="color:orange;">**Spawner Aléatoire**</mark>                         | **5,55%**                   |
+| <mark style="color:orange;">**Spawner Aléatoire**</mark> _(Piglin Zombifié / Blaze / Magma Cube)_                        | **5,55%**                   |
 | <mark style="color:orange;">**Booster Aléatoire de 100% durant 1H**</mark>       | **5,55%**                   |
 | <mark style="color:orange;">**Carte du Moine**</mark>                            | **5,55%**                   |
 | <mark style="color:orange;">**Carte de l'Artiste Martial**</mark>                | **5,55%**                   |
@@ -230,7 +230,7 @@ La clé de la Caisse Draconique s'obtient grâce à <mark style="color:green;">l
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
 
-La clé de la Caisse Abyssale s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">9.09%</mark>.
+La clé de la Caisse Abyssale s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>.
 
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
@@ -248,7 +248,7 @@ La clé de la Caisse Abyssale s'obtient grâce à <mark style="color:green;">la 
 | <mark style="color:blue;">**Cosmétique Aléatoire**</mark>                   | **5,55%**                   |
 | <mark style="color:blue;">**Pack de Décorations Aléatoire**</mark>          | **5,55%**                   |
 | <mark style="color:blue;">**1.500.000**</mark>**💰**                        | **5,55%**                   |
-| <mark style="color:blue;">**Spawner Aléatoire**</mark>                      | **5,55%**                   |
+| <mark style="color:blue;">**Spawner Aléatoire**</mark> _(Guardien / Dauphin / Tortue)_                     | **5,55%**                   |
 | <mark style="color:blue;">**Booster Aléatoire de 100% pendant 1H**</mark>   | **5,55%**                   |
 | <mark style="color:blue;">**Parchemin d'Aventure Impossible**</mark>        | **5,55%**                   |
 | <mark style="color:blue;">**4 Bonbons au Raisin**</mark>                    | **5,55%**                   |
@@ -262,7 +262,7 @@ La clé de la Caisse Abyssale s'obtient grâce à <mark style="color:green;">la 
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse aux Trésors s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark>.
+La clé de la Caisse aux Trésors s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>.
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -283,7 +283,7 @@ La clé de la Caisse aux Trésors s'obtient grâce à <mark style="color:green;"
 | <mark style="color:yellow;">**Arroseur Automatique**</mark>                 | **5,55%**                   |
 | <mark style="color:yellow;">**32 Terres en pot**</mark>                     | **5,55%**                   |
 | <mark style="color:yellow;">**2.000.000💰**</mark>                          | **5,55%**                   |
-| <mark style="color:yellow;">**Spawner Aléatoire**</mark>                    | **5,55%**                   |
+| <mark style="color:yellow;">**Spawner Aléatoire**</mark> _(Piglin Zombifié / Grenouille)_                   | **5,55%**                   |
 | <mark style="color:yellow;">**Booster Aléatoire de 100% pendant 1H**</mark> | **5,55%**                   |
 | <mark style="color:yellow;">**Parchemin d'Aventure Impossible**</mark>      | **5,55%**                   |
 | <mark style="color:yellow;">**4 Bonbons au Raisin**</mark>                  | **5,55%**                   |
@@ -293,7 +293,7 @@ La clé de la Caisse aux Trésors s'obtient grâce à <mark style="color:green;"
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse Halloween s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark>.
+La clé de la Caisse Halloween s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>.
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -313,7 +313,7 @@ La clé de la Caisse Halloween s'obtient grâce à <mark style="color:green;">la
 | <mark style="color:orange;">**Booster Aléatoire de 100% pendant 1H**</mark>     | **5,55%**                   |
 | <mark style="color:orange;">**Peluche Aléatoire**</mark>                        | **5,55%**                   |
 | <mark style="color:orange;">**2.500.000💰**</mark>                              | **5,55%**                   |
-| <mark style="color:orange;">**Spawner Aléatoire**</mark>                        | **5,55%**                   |
+| <mark style="color:orange;">**Spawner Aléatoire**</mark> _(Sorcière / Hoglin)_                       | **5,55%**                   |
 | <mark style="color:orange;">**3 Cartes du Faucheur**</mark>                     | **5,55%**                   |
 | <mark style="color:orange;">**Pierre de Téléportation Donjon Halloween**</mark> | **5,55%**                   |
 | <mark style="color:orange;">**3 Parchemins Halloween**</mark>                   | **5,55%**                   |
@@ -324,7 +324,7 @@ La clé de la Caisse Halloween s'obtient grâce à <mark style="color:green;">la
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse Givrée s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki-evolucraft/le-gameplay/marche-noir#cl%C3%A9-givr%C3%A9e).
+La clé de la Caisse Givrée s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](./marche-noir.md#givré-️).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -345,7 +345,7 @@ La clé de la Caisse Givrée s'obtient grâce à <mark style="color:green;">la c
 | <mark style="color:blue;">**Booster Aléatoire**</mark>            | **5,55%**                   |
 | <mark style="color:blue;">**Cadeau Givré**</mark>                 | **5,55%**                   |
 | <mark style="color:blue;">**2.750.000💰**</mark>                  | **5,55%**                   |
-| <mark style="color:blue;">**Spawner Aléatoire**</mark>            | **5,55%**                   |
+| <mark style="color:blue;">**Spawner Aléatoire**</mark> _(Bonhomme de Neige / Ours Polaire)_           | **5,55%**                   |
 | <mark style="color:blue;">**6 Carte Chevalier des Glaces**</mark> | **5,55%**                   |
 | <mark style="color:blue;">**3 Parchemins des Glaces**</mark>      | **5,55%**                   |
 | <mark style="color:blue;">**4 Bonbons au Raisin**</mark>          | **5,55%**                   |
@@ -355,7 +355,7 @@ La clé de la Caisse Givrée s'obtient grâce à <mark style="color:green;">la c
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse Saint Valentin s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki-evolucraft/le-gameplay/marche-noir#cl%C3%A9-cupidon).
+La clé de la Caisse Saint Valentin s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](./marche-noir.md#st-valentin-💕).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -376,7 +376,7 @@ La clé de la Caisse Saint Valentin s'obtient grâce à <mark style="color:green
 | <mark style="color:red;">**Booster Aléatoire**</mark>                                      | **5,55%**                   |
 | <mark style="color:red;">**Carte de l'Archimage**</mark>                                   | **5,55%**                   |
 | <mark style="color:red;">**3.000.000💰**</mark>                                            | **5,55%**                   |
-| <mark style="color:red;">**Spawner Aléatoire**</mark>                                      | **5,55%**                   |
+| <mark style="color:red;">**Spawner Aléatoire**</mark> _(Guardien / Enderman / Zombie momifié)_                                     | **5,55%**                   |
 | <mark style="color:red;">**3 Parchemins de l'Amour**</mark>                                | **5,55%**                   |
 | <mark style="color:red;">**4 Bonbons au Raisin**</mark>                                    | **5,55%**                   |
 | <mark style="color:red;">**Pierre de Téléportation Aléatoire**</mark> _(Amour ou Cupidon)_ | **5,55%**                   |
@@ -386,7 +386,7 @@ La clé de la Caisse Saint Valentin s'obtient grâce à <mark style="color:green
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse Saint Patrick s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki-evolucraft/le-gameplay/marche-noir#cl%C3%A9-l%C3%A9prechaun).
+La clé de la Caisse Saint Patrick s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](./marche-noir.md).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -406,22 +406,22 @@ La clé de la Caisse Saint Patrick s'obtient grâce à <mark style="color:green;
 | <mark style="color:green;">**Peluche Aléatoire**</mark>                    | **5,56%**                   |
 | <mark style="color:green;">**Booster Aléatoire de 100% pendant 1H**</mark> | **5,56%**                   |
 | <mark style="color:green;">**3.500.000💰**</mark>                          | **5,56%**                   |
-| <mark style="color:green;">**Spawner Aléatoire**</mark>                    | **5,56%**                   |
+| <mark style="color:green;">**Spawner Aléatoire**</mark> _(Vindicateur / Slime)_                   | **5,56%**                   |
 | <mark style="color:green;">**Bière du Leprechaun**</mark>                  | **5,56%**                   |
 | <mark style="color:green;">**Pierre de Téléportation**</mark>              | **5,56%**                   |
 | <mark style="color:green;">**2 Parchemins d'aventure Impossibles**</mark>  | **5,56%**                   |
 | <mark style="color:green;">**4 Bonbons au Raisin**</mark>                  | **5,56%**                   |
 | <mark style="color:green;">**2 Clés du Leprechaun**</mark>                 | **5,56%**                   |
 
-### 🔸 <mark style="color:yellow;">Caisse Pâques 🥚</mark>
+### 🔸 <mark style="color:yellow;">Caisse Pâques 2025🥚</mark>
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse Pâques s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki-evolucraft/le-gameplay/marche-noir#cl%C3%A9-p%C3%A2ques).
+La clé de la Caisse Pâques s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](./marche-noir.md#pâques-🥚).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
-<img src="../.gitbook/assets/Les_Caisses/Paques.png" alt="">
+<img src="../.gitbook/assets/Les_Caisses/Paques2025.png" alt="">
 
 | **Récompense**                                                              | **Pourcentage d'obtention** |
 | --------------------------------------------------------------------------- | --------------------------- |
@@ -431,13 +431,13 @@ La clé de la Caisse Pâques s'obtient grâce à <mark style="color:green;">la c
 | <mark style="color:yellow;">**Bottes du Lapin**</mark>                      | **5,55%**                   |
 | <mark style="color:yellow;">**Traqueur de Donjon**</mark>                   | **5,55%**                   |
 | <mark style="color:yellow;">**Seau Vide Infini**</mark>                     | **5,55%**                   |
-| <mark style="color:yellow;">**Oeufs de Fammilier Pâques**</mark>         | **5,56%**                   |
+| <mark style="color:yellow;">**Oeufs de Familier Pâques**</mark>         | **5,56%**                   |
 | <mark style="color:yellow;">**Pack de décoration**</mark>                   | **5,56%**                   |
 | <mark style="color:yellow;">**Peluche Aléatoire**</mark>                    | **5,56%**                   |
 | <mark style="color:yellow;">**Arme Aléatoire**</mark>                       | **5,56%**                   |
 | <mark style="color:yellow;">**Booster Aléatoire de 100% pendant 1H**</mark> | **5,56%**                   |
 | <mark style="color:yellow;">**4.000.000💰**</mark>                          | **5,56%**                   |
-| <mark style="color:yellow;">**Spawner Aléatoire**</mark>                    | **5,56%**                   |
+| <mark style="color:yellow;">**Spawner Aléatoire**</mark> _(Piglin Zombifié / Hoglin / Lapin)_                   | **5,56%**                   |
 | <mark style="color:yellow;">**Carte du Samouraï**</mark>                    | **5,56%**                   |
 | <mark style="color:yellow;">**Pierre de Téléportation**</mark>              | **5,56%**                   |
 | <mark style="color:yellow;">**3 Parchemins Aléatoires Pâques**</mark>       | **5,56%**                   |
@@ -448,7 +448,7 @@ La clé de la Caisse Pâques s'obtient grâce à <mark style="color:green;">la c
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La clé de la Caisse Summer s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki-evolucraft/le-gameplay/marche-noir#cl%C3%A9-summer).
+La clé de la Caisse Summer s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](./marche-noir.md#summer-2025-️).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -468,7 +468,7 @@ La clé de la Caisse Summer s'obtient grâce à <mark style="color:green;">la cl
 | <mark style="color:blue;">**Arme Aléatoire**</mark>                       | **5,55%**                   |
 | <mark style="color:blue;">**Booster Aléatoire de 100% pendant 1H**</mark> | **5,55%**                   |
 | <mark style="color:blue;">**4.500.000💰**</mark>                          | **5,55%**                   |
-| <mark style="color:blue;">**2 Spawners Aléatoires**</mark>                 | **5,55%**                   |
+| <mark style="color:blue;">**Spawners Aléatoires**</mark> _(Poulpe / Guardien)_                | **5,55%**                   |
 | <mark style="color:blue;">**40 Cartes de l'illusionniste**</mark>         | **5,55%**                   |
 | <mark style="color:blue;">**Carte du chavalier de la mort**</mark>        | **5,55%**                   |
 | <mark style="color:blue;">**Parchemin Abyssal**</mark>                    | **5,55%**                   |
@@ -479,7 +479,7 @@ La clé de la Caisse Summer s'obtient grâce à <mark style="color:green;">la cl
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La <mark style="color:green;">**Clé de la Caisse Antique**</mark> s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-antique).
+La <mark style="color:green;">**Clé de la Caisse Antique**</mark> s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-antique).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -510,7 +510,7 @@ La <mark style="color:green;">**Clé de la Caisse Antique**</mark> s'obtient gr�
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La <mark style="color:green;">**Clé de la Caisse Lune de Sang**</mark> s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-lune-de-sang).
+La <mark style="color:green;">**Clé de la Caisse Lune de Sang**</mark> s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-lune-de-sang).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 
@@ -529,7 +529,7 @@ La <mark style="color:green;">**Clé de la Caisse Lune de Sang**</mark> s'obtien
 | <mark style="color:red;">**Booster Aléatoire de 100% pendant 1H**</mark> | **5,55%**                   |
 | <mark style="color:red;">**Peluche Aléatoire**</mark>                    | **5,55%**                   |
 | <mark style="color:red;">**4.750.000 💲**</mark>                          | **5,55%**                   |
-| <mark style="color:red;">**Spawner Aléatoire**</mark>                    | **5,55%**                   |
+| <mark style="color:red;">**Spawner Aléatoire**</mark> _(Wither Squelette / Sorcière / Blaze)_                   | **5,55%**                   |
 | <mark style="color:red;">**Carte du Chasseur de Phénix**</mark>            | **5,55%**                   |
 | <mark style="color:red;">**6 Cartes du Barbare**</mark>                    | **5,55%**                   |
 | <mark style="color:red;">**Pierre de Téléportation**</mark>              | **5,56%**                   |
@@ -541,7 +541,7 @@ La <mark style="color:green;">**Clé de la Caisse Lune de Sang**</mark> s'obtien
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La <mark style="color:green;">**Clé de la Caisse Pain d'Épice**</mark> s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-pain-depice) avec <mark style="color:green;">16 fragments de clés Pain d'épice</mark> ou <mark style="color:green;">200 Pains d'épice</mark>
+La <mark style="color:green;">**Clé de la Caisse Pain d'Épice**</mark> s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-pain-depice) avec <mark style="color:green;">16 fragments de clés Pain d'épice</mark> ou <mark style="color:green;">200 Pains d'épice</mark>
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 <img src="../.gitbook/assets/Les_Caisses/paindepice.png" alt="">
@@ -561,17 +561,17 @@ La <mark style="color:green;">**Clé de la Caisse Pain d'Épice**</mark> s'obtie
 | <mark style="color:red;">**Booster Aléatoire de 100% pendant 1H**</mark>    | **5,56%**                   |
 | <mark style="color:red;">**Peluche Aléatoire**</mark>                       | **5,56%**                   |
 | <mark style="color:red;">**Cadeau Pain d'épice**</mark>                     | **5,56%**                   |
-| <mark style="color:red;">**Spawner Aléatoire**</mark>                       | **5,56%**                   |
+| <mark style="color:red;">**Spawner Aléatoire**</mark> _(Renard / Bonhomme de Neige / Ours Polaire)_                      | **5,56%**                   |
 | <mark style="color:red;">**4.750.000 💲**</mark>                            | **5,56%**                   |
 | <mark style="color:red;">**Parchemin Aléatoire Noël**</mark>                | **5,56%**                   |
 | <mark style="color:red;">**4 Bonbons au Raisin**</mark>                     | **5,56%**                   |
 | <mark style="color:red;">**2 Clés Pain d'épice**</mark>                     | **5,56%**                   |
 
-### 🔸 <mark style="color:red;">Caisse Lunaire 🎑</mark>
+### 🔸 <mark style="color:green;">Caisse Lunaire 🎑</mark>
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La <mark style="color:green;">**Clé de la Caisse lunaire**</mark> s'obtient grâce à <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">8.33%</mark> ou via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-pain-depice) avec <mark style="color:green;">16 fragments de clés lunaire</mark>
+La <mark style="color:green;">**Clé de la Caisse lunaire**</mark> s'obtient via le [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-pain-depice) avec l'échange de <mark style="color:green;">16 fragments de clés lunaire</mark> ou via <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 <figure><img src="../.gitbook/assets/Les_Caisses/lunaire.png" alt=""><figcaption></figcaption></figure>
@@ -594,38 +594,171 @@ La <mark style="color:green;">**Clé de la Caisse lunaire**</mark> s'obtient gr�
 | <mark style="color:green;">**Pack de décoration Lunaire**</mark>     | **5,56%**                   |
 | <mark style="color:green;">**Booster Aléatoire**</mark>              | **5,56%**                   |
 | <mark style="color:green;">**5.000.000💰**</mark>                    | **5,56%**                   |
-| <mark style="color:green;">**Spawner Aléatoire**</mark>              | **5,56%**                   |
+| <mark style="color:green;">**Spawner Aléatoire**</mark> _(Lapin / Cochon / Renard)_            | **5,56%**                   |
 | <mark style="color:green;">**2 Clés Lunaire**</mark>                 | **5,56%**                   |
 
-### 🔸 <mark style="color:red;">Caisse Lunaire 🎑</mark>
+### 🔸 <mark style="color:yellow;">Caisse de Pâques 2026 🐰</mark>
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La <mark style="color:green;">**Clé de la Caisse Paque**</mark> s'obtient en l'achetant via <mark style="color:green;">**le `/boutique`**</mark> au prix de <mark style="color:green;">**850 gemmes 💎**</mark> ou via la <mark style="color:green;">**Boutique Temporaire du `/paque`**</mark> contre <mark style="color:green;">**16 fragments de clé Paque**</mark>
+La <mark style="color:green;">**Clé de la Caisse Pâques 2026**</mark> s'obtient via l'échange de [<mark style="color:green;">**Marché Noir 🧥**</mark>](https://wiki.evolucraft.fr/le-gameplay/marche-noir#cle-pain-depice) avec <mark style="color:green;">16 fragments de clés Pâques 2026</mark> ou via <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
-<figure><img src="../.gitbook/assets/Les_Caisses/caisse_paques(2026).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Les_Caisses/Paques2026.png" alt=""><figcaption></figcaption></figure>
 
 | **Récompense**                                                       | **Pourcentage d'obtention** |
 | -------------------------------------------------------------------- | --------------------------- |
-| <mark style="color:green;">**Casque en Chocolat**</mark>                 | **5,55%**                   |
-| <mark style="color:green;">**Plastron en Chocolat**</mark>               | **5,55%**                   |
-| <mark style="color:green;">**Jambières en Chocolat**</mark>              | **5,55%**                   |
-| <mark style="color:green;">**Bottes en Chocolat**</mark>                 | **5,55%**                   |
-| <mark style="color:green;">**Epée en Chocolat**</mark>                   | **5,55%**                   |
-| <mark style="color:green;">**Pioche en Chocolat**</mark>                 | **5,55%**                   |
-| <mark style="color:green;">**Hache en Chocolat**</mark>                  | **5,55%**                   |
-| <mark style="color:green;">**Pelle en Chocolat**</mark>                  | **5,56%**                   |
-| <mark style="color:green;">**Houe en Chocolat**</mark>                   | **5,56%**                   |
-| <mark style="color:green;">**Canne à Pêche en Chocolat**</mark>          | **5,56%**                   |
-| <mark style="color:green;">**Booster Aléatoire**</mark>                | **5,56%**                   |
-| <mark style="color:green;">**Pack de Décorations**</mark>      | **5,56%**                   |
-| <mark style="color:green;">**Armes de classe Aléatoire**</mark>      | **5,56%**                   |
-| <mark style="color:green;">**Oeuf de Familier**</mark>     | **5,56%**                   |
-| <mark style="color:green;">**Pelluche Aléatoire**</mark>              | **5,56%**                   |
-| <mark style="color:green;">**Plaque de Chocolat**</mark>                    | **5,56%**                   |
-| <mark style="color:green;">**Spawner Aléatoire**</mark>              | **5,56%**                   |
-| <mark style="color:green;">**Poudre de Chocolat**</mark>                 | **5,56%**                   |
+| <mark style="color:yelllow;">**Casque en Chocolat**</mark>                 | **5,55%**                   |
+| <mark style="color:yelllow;">**Plastron en Chocolat**</mark>               | **5,55%**                   |
+| <mark style="color:yelllow;">**Jambières en Chocolat**</mark>              | **5,55%**                   |
+| <mark style="color:yelllow;">**Bottes en Chocolat**</mark>                 | **5,55%**                   |
+| <mark style="color:yelllow;">**Epée en Chocolat**</mark>                   | **5,55%**                   |
+| <mark style="color:yelllow;">**Pioche en Chocolat**</mark>                 | **5,55%**                   |
+| <mark style="color:yelllow;">**Hache en Chocolat**</mark>                  | **5,55%**                   |
+| <mark style="color:yelllow;">**Pelle en Chocolat**</mark>                  | **5,56%**                   |
+| <mark style="color:yelllow;">**Houe en Chocolat**</mark>                   | **5,56%**                   |
+| <mark style="color:yelllow;">**Canne à Pêche en Chocolat**</mark>          | **5,56%**                   |
+| <mark style="color:yelllow;">**Booster Aléatoire**</mark>                | **5,56%**                   |
+| <mark style="color:yelllow;">**Pack de Décorations**</mark>      | **5,56%**                   |
+| <mark style="color:yelllow;">**Armes de classe Aléatoire**</mark>      | **5,56%**                   |
+| <mark style="color:yelllow;">**Oeuf de Familier**</mark>     | **5,56%**                   |
+| <mark style="color:yelllow;">**Peluche Aléatoire**</mark>              | **5,56%**                   |
+| <mark style="color:yelllow;">**Plaque de Chocolat**</mark>                    | **5,56%**                   |
+| <mark style="color:yelllow;">**Spawner Aléatoire**</mark> _(Lapin / Poulet / Mouton)_            | **5,56%**                   |
+| <mark style="color:yelllow;">**Poudre de Chocolat**</mark>                 | **5,56%**                   |
+
+### 🔸 <mark style="color:cyan;">Caisse Aquatique 🌊</mark>
+
+#### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
+
+La <mark style="color:green;">**Clé de la Caisse Aquatique**</mark> s'obtient via <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>
+
+#### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
+<figure><img src="../.gitbook/assets/Les_Caisses/Aquatique.png" alt=""><figcaption></figcaption></figure>
+
+| **Récompense**                                                              | **Pourcentage d'obtention** |
+| ----------------------------------------------------------------------------- | --------------------------- |
+| <mark style="color:cyan;">**Casque d'Été**</mark>                          | **5,55%**                   |
+| <mark style="color:cyan;">**Plastron d'Été**</mark>                        | **5,55%**                   |
+| <mark style="color:cyan;">**Pantalon d'Été**</mark>                        | **5,55%**                   |
+| <mark style="color:cyan;">**Bottes d'Été**</mark>                          | **5,55%**                   |
+| <mark style="color:cyan;">**Épée de l'Été**</mark>                         | **5,55%**                   |
+| <mark style="color:cyan;">**Marteau de l'Été**</mark>                      | **5,55%**                   |
+| <mark style="color:cyan;">**Hache de l'Été**</mark>                        | **5,56%**                   |
+| <mark style="color:cyan;">**Pelle de l'Été**</mark>                        | **5,56%**                   |
+| <mark style="color:cyan;">**Canne à Pêche de l'Été**</mark>                | **5,56%**                   |
+| <mark style="color:cyan;">**Bâton de l'Été**</mark>                        | **5,56%**                   |
+| <mark style="color:cyan;">**Spawner Aléatoire**</mark> _(Tortue / Dauphin / Grenouille)_ | **5,56%**                   |
+| <mark style="color:cyan;">**Oeuf de Familier Été**</mark>                  | **5,56%**                   |
+| <mark style="color:cyan;">**Pierre de Téléportation Aléatoire**</mark> _(Donjons, hors Caverne et Laboratoire)_ | **5,56%**                   |
+| <mark style="color:cyan;">**Carte de Classe Aléatoire Mythique**</mark>    | **5,56%**                   |
+| <mark style="color:cyan;">**Cosmétique Aléatoire**</mark>                  | **5,56%**                   |
+| <mark style="color:cyan;">**3 Parchemins d'Aventure Impossible**</mark>    | **5,56%**                   |
+| <mark style="color:cyan;">**10.000.000💰**</mark>                          | **5,56%**                   |
+| <mark style="color:cyan;">**2 Clés Aquatique**</mark>                      | **5,56%**                   |
+
+### 🔸 <mark style="color:orange;">Caisse Élémentaire 🔥❄️🪨</mark>
+
+#### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
+
+La <mark style="color:green;">**Clé de la Caisse Élémentaire**</mark> s'obtient via <mark style="color:green;">la clé aléatoire</mark> avec une petite chance de l'obtenir de <mark style="color:green;">6.25%</mark>
+
+#### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
+<figure><img src="../.gitbook/assets/Les_Caisses/Elementaire.png" alt=""><figcaption></figcaption></figure>
+
+| **Récompense**                                                              | **Pourcentage d'obtention** |
+| ----------------------------------------------------------------------------- | --------------------------- |
+| <mark style="color:orange;">**Casque Élémental**</mark>                       | **5,55%**                   |
+| <mark style="color:orange;">**Plastron Élémental**</mark>                     | **5,55%**                   |
+| <mark style="color:orange;">**Pantalon Élémental**</mark>                     | **5,55%**                   |
+| <mark style="color:orange;">**Bottes Élémentales**</mark>                     | **5,55%**                   |
+| <mark style="color:orange;">**Arme de Classe Aléatoire**</mark>               | **5,55%**                   |
+| <mark style="color:orange;">**Fragments de Clé ×6**</mark>                   | **5,55%**                   |
+| <mark style="color:orange;">**Oeuf de Familier Élémental**</mark> _(Pytyx 40%, Zephyrn 35%, Aquarok 25%)_ | **5,55%**                   |
+| <mark style="color:orange;">**Carte de Classe Aléatoire Mythique**</mark>     | **5,55%**                   |
+| <mark style="color:orange;">**Carte de Classe Avatar**</mark>                 | **5,55%**                   |
+| <mark style="color:orange;">**Adamantium**</mark>                             | **5,55%**                   |
+| <mark style="color:orange;">**Cosmétique Aléatoire**</mark>                   | **5,55%**                   |
+| <mark style="color:orange;">**3 Parchemins d'Aventure Impossible**</mark>     | **5,55%**                   |
+| <mark style="color:orange;">**11.000.000💰**</mark>                           | **5,55%**                   |
+| <mark style="color:orange;">**2 Clés Élémentales**</mark>                     | **5,55%**                   |
+| <mark style="color:orange;">**Poussière d'Étoile Élémentale**</mark>          | **5,55%**                   |
+| <mark style="color:orange;">**Spawner Aléatoire**</mark> _(Golem / Blaze / Zombie)_ | **5,55%**                   |
+| <mark style="color:orange;">**4 Bonbons au Raisin**</mark>                    | **5,55%**                   |
+| <mark style="color:orange;">**Pierre de Téléportation**</mark>                | **5,55%**                   |
+
+### 🔸 <mark style="color:purple;">Caisse Maudite 👁️</mark>
+
+#### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
+
+Les informations concernant l'obtention de la <mark style="color:purple;">**Clé de la Caisse Maudite**</mark> seront ajoutées prochainement.
+
+#### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
+
+| **Récompense** | **Pourcentage d'obtention** |
+| -------------- | --------------------------- |
+| <mark style="color:purple;">**Casque Maudit**</mark> | **5,55%** |
+| <mark style="color:purple;">**Plastron Maudit**</mark> | **5,55%** |
+| <mark style="color:purple;">**Pantalon Maudit**</mark> | **5,55%** |
+| <mark style="color:purple;">**Bottes Maudites**</mark> | **5,55%** |
+| <mark style="color:purple;">**Arme de Classe Maudite Aléatoire**</mark> _(Lame Maudite du Titan, Arc Maudit du Chasseur, Sceptre Maudit de l'Ombre, Faux Maudite du Spectre, Épée Maudite du Revenant)_ | **5,55%** |
+| <mark style="color:purple;">**Marteau Maudit**</mark> | **5,55%** |
+| <mark style="color:purple;">**Hache Maudite**</mark> | **5,55%** |
+| <mark style="color:purple;">**Pelle Maudite**</mark> | **5,55%** |
+| <mark style="color:purple;">**Canne à Pêche Maudite**</mark> | **5,56%** |
+| <mark style="color:purple;">**Houe Maudite**</mark> | **5,56%** |
+| <mark style="color:purple;">**Œuf de Familier Maudit**</mark> _(Œil Maudit 40%, Vouivre Maudite 35%, Diablotin Maudit 25%)_ | **5,56%** |
+| <mark style="color:purple;">**Cosmétique Aléatoire**</mark> | **5,56%** |
+| <mark style="color:purple;">**Carte de Classe Aléatoire**</mark> _(Épique 60%, Légendaire 35%, Mythique 5%)_ | **5,56%** |
+| <mark style="color:purple;">**4 Tickets de Donjon Maudit**</mark> | **5,56%** |
+| <mark style="color:purple;">**3 Parchemins Maudits**</mark> | **5,56%** |
+| <mark style="color:purple;">**12.000.000💰**</mark> | **5,56%** |
+| <mark style="color:purple;">**Adamantium Maudit**</mark> | **5,56%** |
+| <mark style="color:purple;">**2 Clés Maudites**</mark> | **5,56%** |
+
+### 🔸 <mark style="color:yellow;">Caisse Black Friday 🛒</mark>
+
+#### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
+
+Les **Clés Black Friday** peuvent être achetées depuis le menu de l'[**Événement Black Friday**](black-friday.md), accessible grâce au PNJ présent au spawn ou à la commande **`/blackweek`**.
+
+#### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
+
+<figure><img src="../.gitbook/assets/Evenement/BlackFriday/Caisse.png" alt="Récompenses de la Caisse Black Friday"></figure>
+
+{% hint style="info" %}
+Les trois premières offres changent **tous les jours**. L'offre légendaire contient toujours une **ancienne clé**, tandis que les lots proposés dans les offres épique et mythique sont plus variés.
+{% endhint %}
+
+| **Récompense** | **Pourcentage d'obtention** |
+| -------------- | --------------------------- |
+| <mark style="color:red;">**Offre Mythique du Jour**</mark> _(lot variable)_ | **1,72%** |
+| <mark style="color:purple;">**Ancienne Clé du Jour**</mark> | **6%** |
+| <mark style="color:blue;">**Offre Épique du Jour**</mark> _(lot variable)_ | **7,07%** |
+| **Clé Aléatoire** | **3,44%** |
+| **Carte de Classe Aléatoire Légendaire** | **4%** |
+| **Cosmétique Aléatoire Black Friday** | **4%** |
+| **7.500.000💰** | **5,56%** |
+| **8 Jetons** _(à utiliser dans la Caisse Jackpot)_ | **5,56%** |
+| **Spawner Aléatoire Black Friday** | **5,56%** |
+| **Booster Aléatoire Black Friday** | **5,56%** |
+| **2 Parchemins d'Aventure Impossible** | **5,56%** |
+| **Pierre de Téléportation Black Friday** | **5,56%** |
+| **5.000.000💰** | **6,74%** |
+| **5 Jetons** _(à utiliser dans la Caisse Jackpot)_ | **6,74%** |
+| **3 Parchemins d'Aventure Expert** | **6,74%** |
+| **3 Bonbons à la Fraise** | **6,74%** |
+| **5 Bonbons au Raisin** | **6,74%** |
+| **Pack de Décorations Aléatoire** | **6,74%** |
+
+#### 🔹 <mark style="color:blue;">Le système de pity 🎯</mark>
+
+Si vous n'obtenez aucun lot **légendaire** ou **mythique** pendant un certain nombre d'ouvertures, une récompense de la rareté concernée finit par vous être garantie.
+
+| **Rareté** | **Compteur** | **Prochaine chance** |
+| ---------- | :----------: | :------------------: |
+| <mark style="color:purple;">**Légendaire**</mark> | **0/10** | **14%** |
+| <mark style="color:red;">**Mythique**</mark> | **0/30** | **5,16%** |
 
 ### 🔸 <mark style="color:green;">Et d'autres nouvelles caisses sont à prévoir...</mark>
 

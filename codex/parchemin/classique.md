@@ -14,7 +14,7 @@ Le <mark style="color:green;">Parchemin Facile</mark> s'obtient de plusieurs fa�
 * **Parchemin Aléatoire ❔**
 * **Les récompenses des niveau de métiers ⚒️**
 * **Les récompenses du [Donjon Commun 🟩](https://wiki.evolucraft.fr/codex/donjons/commun)**
-* **Le [/rewards 🕒](https://wiki.evolucraft.fr/tuto-et-astuce/gagner-argent#le-rewards)**
+* **Le [/rewards 🕒](../../faq/monnaie/gagner-coins.md#le-rewards)**
 * **Les offres du /boutique 🛒** *(50 gemmes 💎)
 * **Lucky Block Commun ❇️**
 * **Lucky Block Gold ✴️**
@@ -50,7 +50,7 @@ Le <mark style="color:yellow;">Parchemin Avancé</mark> s'obtient de plusieurs f
 * **Le /AFK💤**
 * **Les récompenses des niveau de métiers ⚒️**
 * **Les récompenses des [Donjon Rare 🟨](https://wiki.evolucraft.fr/codex/donjons/rare), [Donjon Draconique 🐉](https://wiki.evolucraft.fr/codex/donjons/draconique) et [Donjon Caverne Glaciale ⛰️](https://wiki.evolucraft.fr/codex/donjons/caverne)**
-* **Le [/rewards 🕒](https://wiki.evolucraft.fr/tuto-et-astuce/gagner-argent#le-rewards)**
+* **Le [/rewards 🕒](../../faq/monnaie/gagner-coins.md#le-rewards)**
 * **Les offres du /boutique 🛒** *(100 gemmes 💎)*
 * **Lucky Block Commun ❇️**
 * **Lucky Block Gold ✴️**
@@ -165,6 +165,8 @@ Le <mark style="color:red;">Parchemin Impossible</mark> s'obtient de plusieurs f
   * **[Abyssale 🌊](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-abyssal)**
   * **[Trésors 🏴‍☠️](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-aux-tresors)**
   * **[St-Patrick 🍀](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-saint-patrick)** *(avec 2 parchemins)*
+  * **[Aquatique 🌊](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-aquatique)** *(avec 3 parchemins)*
+  * **[Élémentaire 🔥❄️🪨](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-elementaire)** *(avec 3 parchemins)*
 * **Les offres du /boutique 🛒** *(300 gemmes 💎)*
 * **Lucky Block Gold ✴️**
 
