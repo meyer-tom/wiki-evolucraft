@@ -59,6 +59,61 @@ Les boules de Noël sont cachées **uniquement dans le village principal** du sp
 
 Les joueurs qui retrouvent les **100 boules de Noël** obtiennent en plus un **tag unique** 🏷️.
 
-## ⏳ La deuxième partie
+## 🍭 La deuxième partie
 
-La **deuxième partie** de la mise à jour, la plus importante, arrivera **dans le courant du mois**. Gardez vos **sucres d'orge** de côté, ils y seront utiles !
+La **deuxième partie** de la mise à jour de Noël est arrivée ! De **nouvelles fonctionnalités** ont été ajoutées au menu de l'événement (**`/noel`**).
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuPrincipalPartie2.png" alt="Menu de l'événement de Noël lors de la deuxième partie"><figcaption>Menu de l'événement de Noël lors de la deuxième partie</figcaption></figure>
+
+### 🔑 La Caisse Sucre d'Orge
+
+En cliquant sur la **clé** dans le menu de l'événement, vous serez redirigé vers la **`/boutique`**, où vous pourrez acheter des **clés Sucre d'Orge**.
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuCaisseSucreDorge.png" alt="Accès à la Caisse Sucre d'Orge depuis le menu de Noël"><figcaption>Accès à la Caisse Sucre d'Orge depuis le menu de Noël</figcaption></figure>
+
+Retrouvez toutes les récompenses de cette caisse sur la page [**Les Caisses 🎁**](https://wiki.evolucraft.fr/le-gameplay/les-caisses).
+
+### 🏆 Le classement
+
+Le **sapin** du menu affiche le **classement des joueurs ayant récolté le plus de sucres d'orge** 🍭, ainsi que les **récompenses** prévues pour les joueurs du **top**.
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuClassement.png" alt="Accès au classement des sucres d'orge depuis le menu de Noël"><figcaption>Accès au classement des sucres d'orge depuis le menu de Noël</figcaption></figure>
+
+### 🏰 Les donjons de Noël
+
+La **boule à neige** du menu présente les **deux nouveaux donjons de Noël** :
+
+| **Donjon** | **Niveau requis** |
+| ---------- | :---------------: |
+| <mark style="color:green;">**Donjon de Noël**</mark> | **30** |
+| <mark style="color:red;">**Donjon de Noël Héroïque**</mark> | **50** |
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuDonjon.png" alt="Accès aux donjons de Noël depuis le menu de Noël"><figcaption>Accès aux donjons de Noël depuis le menu de Noël</figcaption></figure>
+
+### ⚔️ Le raid de Noël
+
+Chaque jour à **18h** et à **21h**, un **nouveau monde** s'ouvre pour le **raid de Noël**. Tous les joueurs peuvent s'y téléporter grâce à la **boule de neige** du menu pour affronter des **vagues de monstres** et des **boss**, et ainsi **libérer le village** !
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuRaid.png" alt="Accès au raid de Noël depuis le menu de Noël"><figcaption>Accès au raid de Noël depuis le menu de Noël</figcaption></figure>
+
+{% hint style="warning" %}
+Tout au long de l'événement, des **petits événements** viendront pimenter les raids : ils les rendront **plus difficiles**, mais rapporteront aussi des **récompenses bonus** !
+{% endhint %}
+
+{% hint style="success" %}
+À la fin de l'événement, une **récompense globale** sera distribuée à **tous les joueurs ayant participé** aux raids.
+{% endhint %}
+
+### 🎁 Les paliers d'achat
+
+Comme lors de l'**événement Black Friday**, des **paliers communautaires** sont accessibles grâce au **cadeau** du menu. Chaque **caisse de Noël ouverte** par un joueur fait grimper le **compteur commun** : plus la communauté ouvre de caisses, plus les récompenses débloquées sont nombreuses !
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuPaliers.png" alt="Accès aux paliers d'achat depuis le menu de Noël"><figcaption>Accès aux paliers d'achat depuis le menu de Noël</figcaption></figure>
+
+| **Palier** | **Caisses ouvertes** | **Récompense** |
+| :--------: | :------------------: | -------------- |
+| **1** | **100** | <mark style="color:green;">**1.000.000💰**</mark> |
+| **2** | **250** | <mark style="color:green;">**1 Cadeau de Noël**</mark> |
+| **3** | **500** | <mark style="color:green;">**1 Clé Sucre d'Orge**</mark> |
+| **4** | **750** | <mark style="color:green;">**2.500.000💰**</mark> + <mark style="color:green;">**1 Pierre de Téléportation de Noël**</mark> |
+| **5** | **1000** | <mark style="color:green;">**2 Clés Sucre d'Orge**</mark> + <mark style="color:green;">**1 Œuf de Familier Sucre d'Orge**</mark> |
