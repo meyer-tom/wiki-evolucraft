@@ -65,6 +65,22 @@ La **deuxième partie** de la mise à jour de Noël est arrivée ! De **nouvelle
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuPrincipalPartie2.png" alt="Menu de l'événement de Noël lors de la deuxième partie"><figcaption>Menu de l'événement de Noël lors de la deuxième partie</figcaption></figure>
 
+### 🛍️ La boutique de Noël
+
+Le **sucre d'orge** du menu ouvre la **boutique de Noël**. Dépensez-y vos **sucres d'orge** 🍭 pour obtenir des **objets exclusifs de Noël** : **cosmétiques**, **décorations** et bien plus encore !
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuBoutique.png" alt="Accès à la boutique de Noël depuis le menu de Noël"><figcaption>Accès à la boutique de Noël depuis le menu de Noël</figcaption></figure>
+
+### 🧦 Le marché noir de Noël
+
+La **chaussette** du menu donne accès au [**marché noir 🧥**](https://wiki.evolucraft.fr/le-gameplay/marche-noir) de Noël. Échangez-y vos **chaussettes de Noël** contre des **armes de classe exclusives** !
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuMarcheNoir.png" alt="Accès au marché noir de Noël depuis le menu de Noël"><figcaption>Accès au marché noir de Noël depuis le menu de Noël</figcaption></figure>
+
+{% hint style="info" %}
+Les **chaussettes de Noël** s'obtiennent notamment grâce au [**Parchemin Sucre d'Orge 🍭**](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-sucre-dorge).
+{% endhint %}
+
 ### 🔑 La Caisse Sucre d'Orge
 
 En cliquant sur la **clé** dans le menu de l'événement, vous serez redirigé vers la **`/boutique`**, où vous pourrez acheter des **clés Sucre d'Orge**.
@@ -85,8 +101,8 @@ La **boule à neige** du menu présente les **deux nouveaux donjons de Noël** :
 
 | **Donjon** | **Niveau requis** |
 | ---------- | :---------------: |
-| <mark style="color:green;">**Donjon de Noël**</mark> | **30** |
-| <mark style="color:red;">**Donjon de Noël Héroïque**</mark> | **50** |
+| [<mark style="color:red;">**Donjon de Noël 🎄**</mark>](https://wiki.evolucraft.fr/codex/donjons/noel) | **30** |
+| [<mark style="color:purple;">**Donjon de Noël Héroïque ⭐**</mark>](https://wiki.evolucraft.fr/codex/donjons/noel-heroique) | **60** |
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuDonjon.png" alt="Accès aux donjons de Noël depuis le menu de Noël"><figcaption>Accès aux donjons de Noël depuis le menu de Noël</figcaption></figure>
 
