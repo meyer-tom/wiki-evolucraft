@@ -71,11 +71,15 @@ Le **sucre d'orge** du menu ouvre la **boutique de Noël**. Dépensez-y vos **su
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuBoutique.png" alt="Accès à la boutique de Noël depuis le menu de Noël"><figcaption>Accès à la boutique de Noël depuis le menu de Noël</figcaption></figure>
 
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/Boutique.png" alt="Menu de la boutique de Noël"><figcaption>Menu de la boutique de Noël</figcaption></figure>
+
 ### 🧦 Le marché noir de Noël
 
 La **chaussette** du menu donne accès au [**marché noir 🧥**](https://wiki.evolucraft.fr/le-gameplay/marche-noir) de Noël. Échangez-y vos **chaussettes de Noël** contre des **armes de classe exclusives** !
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuMarcheNoir.png" alt="Accès au marché noir de Noël depuis le menu de Noël"><figcaption>Accès au marché noir de Noël depuis le menu de Noël</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MarcheNoir.png" alt="Menu du marché noir de Noël"><figcaption>Menu du marché noir de Noël</figcaption></figure>
 
 {% hint style="info" %}
 Les **chaussettes de Noël** s'obtiennent notamment grâce au [**Parchemin Sucre d'Orge 🍭**](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-sucre-dorge).
@@ -94,6 +98,8 @@ Retrouvez toutes les récompenses de cette caisse sur la page [**Les Caisses �
 Le **sapin** du menu affiche le **classement des joueurs ayant récolté le plus de sucres d'orge** 🍭, ainsi que les **récompenses** prévues pour les joueurs du **top**.
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuClassement.png" alt="Accès au classement des sucres d'orge depuis le menu de Noël"><figcaption>Accès au classement des sucres d'orge depuis le menu de Noël</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/Classement.png" alt="Menu du classement des sucres d'orge"><figcaption>Menu du classement des sucres d'orge</figcaption></figure>
 
 ### 🏰 Les donjons de Noël
 
@@ -125,6 +131,8 @@ Tout au long de l'événement, des **happenings** viendront pimenter les raids :
 Comme lors de l'**événement Black Friday**, des **paliers communautaires** sont accessibles grâce au **cadeau** du menu. Chaque **caisse de Noël ouverte** par un joueur fait grimper le **compteur commun** : plus la communauté ouvre de caisses, plus les récompenses débloquées sont nombreuses !
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuPaliers.png" alt="Accès aux paliers d'achat depuis le menu de Noël"><figcaption>Accès aux paliers d'achat depuis le menu de Noël</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/PalierCommunautaire.png" alt="Menu des paliers communautaires"><figcaption>Menu des paliers communautaires</figcaption></figure>
 
 | **Palier** | **Caisses ouvertes** | **Récompense** |
 | :--------: | :------------------: | -------------- |
