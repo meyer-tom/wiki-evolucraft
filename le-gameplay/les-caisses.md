@@ -764,10 +764,10 @@ Si vous n'obtenez aucun lot **légendaire** ou **mythique** pendant un certain n
 
 #### 🔹 <mark style="color:blue;">Son obtention 🤔</mark>
 
-La <mark style="color:red;">**Clé de la Caisse Sucre d'Orge**</mark> s'obtient pendant la [<mark style="color:green;">**deuxième partie de la mise à jour de Noël 🎄**</mark>](https://wiki.evolucraft.fr/le-gameplay/evenement-noel) :
+La <mark style="color:red;">**Clé de la Caisse Sucre d'Orge**</mark> s'obtient pendant la [<mark style="color:green;">**deuxième partie de la mise à jour de Noël 🎄**</mark>](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel) :
 
 * en l'achetant sur la <mark style="color:green;">**`/boutique`**</mark>, accessible directement depuis le menu de l'événement (**`/noel`**) ;
-* grâce aux <mark style="color:green;">**paliers d'achat communautaires**</mark> de l'événement (<mark style="color:green;">1 clé</mark> au palier 3 et <mark style="color:green;">2 clés</mark> au palier 5).
+* grâce aux <mark style="color:green;">**paliers d'achat communautaires**</mark> de l'événement (<mark style="color:green;">1 clé</mark> au palier 4 et <mark style="color:green;">2 clés</mark> au palier 5).
 
 #### 🔹 <mark style="color:blue;">Ses récompenses 🎰</mark>
 

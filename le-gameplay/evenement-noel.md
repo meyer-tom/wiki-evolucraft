@@ -136,8 +136,8 @@ Comme lors de l'**événement Black Friday**, des **paliers communautaires** son
 
 | **Palier** | **Caisses ouvertes** | **Récompense** |
 | :--------: | :------------------: | -------------- |
-| **1** | **100** | <mark style="color:green;">**1.000.000💰**</mark> |
-| **2** | **250** | <mark style="color:green;">**1 Cadeau de Noël**</mark> |
-| **3** | **500** | <mark style="color:green;">**1 Clé Sucre d'Orge**</mark> |
-| **4** | **750** | <mark style="color:green;">**2.500.000💰**</mark> + <mark style="color:green;">**1 Pierre de Téléportation de Noël**</mark> |
-| **5** | **1000** | <mark style="color:green;">**2 Clés Sucre d'Orge**</mark> + <mark style="color:green;">**1 Œuf de Familier Sucre d'Orge**</mark> |
+| **1** | **100** | <mark style="color:green;">**1.000.000💰**</mark> + <mark style="color:green;">**2 Cartes de Classe Aléatoire Rare**</mark> + <mark style="color:green;">**3 Parchemins Sucre d'Orge**</mark> |
+| **2** | **500** | <mark style="color:green;">**2.500.000💰**</mark> + <mark style="color:green;">**1 Pierre de Téléportation de Noël**</mark> + <mark style="color:green;">**5 Bonbons à la Myrtille**</mark> |
+| **3** | **1000** | <mark style="color:green;">**1 Carte de Classe Aléatoire Épique**</mark> + <mark style="color:green;">**1 Pierre de Téléportation de Noël**</mark> + <mark style="color:green;">**3 Bonbons Sucre d'Orge**</mark> |
+| **4** | **1500** | <mark style="color:green;">**1 Clé Sucre d'Orge**</mark> + <mark style="color:green;">**5 Bonbons Sucre d'Orge**</mark> |
+| **5** | **2000** | <mark style="color:green;">**2 Clés Sucre d'Orge**</mark> + <mark style="color:green;">**Tag « Esprit de Noël »**</mark> |

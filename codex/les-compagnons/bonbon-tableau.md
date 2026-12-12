@@ -13,7 +13,7 @@ Ces <mark style="color:green;">**bonbons**</mark> existent en **5 raretés diff�
 * <mark style="color:blue;">**Bonbon à la Myrtille 🔵**</mark> _( +24 XP )_  
 * <mark style="color:purple;">**Bonbon aux Raisins 🍇**</mark> _( +32 XP )_  
 * <mark style="color:red;">**Bonbon à la Fraise 🍓**</mark> _( +50 XP )_  
-* <mark style="color:red;">**Bonbon Sucre d'Orge 🍭**</mark> _( +75 XP )_ : bonbon spécial de l'[**événement de Noël 🎄**](https://wiki.evolucraft.fr/le-gameplay/evenement-noel), obtenable dans la [**Caisse Sucre d'Orge**](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-sucre-dorge) et le [**Donjon de Noël Héroïque**](https://wiki.evolucraft.fr/codex/donjons/noel-heroique)  
+* <mark style="color:red;">**Bonbon Sucre d'Orge 🍭**</mark> _( +75 XP )_ : bonbon spécial de l'[**événement de Noël 🎄**](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel), obtenable dans la [**Caisse Sucre d'Orge**](https://wiki.evolucraft.fr/le-gameplay/les-caisses#caisse-sucre-dorge) , le [**Donjon de Noël Héroïque**](https://wiki.evolucraft.fr/codex/donjons/noel-heroique) et les [**paliers communautaires**](https://wiki.evolucraft.fr/le-gameplay/les-evenements/evenement-noel#les-paliers-dachat)  
 
 ## 💠 Où en obtenir ? 📌
 
