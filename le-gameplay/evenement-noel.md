@@ -71,7 +71,7 @@ Le **sucre d'orge** du menu ouvre la **boutique de Noël**. Dépensez-y vos **su
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuBoutique.png" alt="Accès à la boutique de Noël depuis le menu de Noël"><figcaption>Accès à la boutique de Noël depuis le menu de Noël</figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Evenement/Noel2026/Boutique.png" alt="Menu de la boutique de Noël"><figcaption>Menu de la boutique de Noël</figcaption></figure>
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/Boutique.png" alt="Le menu de la boutique de Noël"><figcaption>Le menu de la boutique de Noël</figcaption></figure>
 
 ### 🧦 Le marché noir de Noël
 
@@ -79,7 +79,7 @@ La **chaussette** du menu donne accès au [**marché noir 🧥**](https://wiki.e
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuMarcheNoir.png" alt="Accès au marché noir de Noël depuis le menu de Noël"><figcaption>Accès au marché noir de Noël depuis le menu de Noël</figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Evenement/Noel2026/MarcheNoir.png" alt="Menu du marché noir de Noël"><figcaption>Menu du marché noir de Noël</figcaption></figure>
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/MarcheNoir.png" alt="Le menu du marché noir de Noël"><figcaption>Le menu du marché noir de Noël</figcaption></figure>
 
 {% hint style="info" %}
 Les **chaussettes de Noël** s'obtiennent notamment grâce au [**Parchemin Sucre d'Orge 🍭**](https://wiki.evolucraft.fr/codex/parchemin/evenement#parchemin-sucre-dorge).
@@ -99,7 +99,7 @@ Le **sapin** du menu affiche le **classement des joueurs ayant récolté le plus
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuClassement.png" alt="Accès au classement des sucres d'orge depuis le menu de Noël"><figcaption>Accès au classement des sucres d'orge depuis le menu de Noël</figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Evenement/Noel2026/Classement.png" alt="Menu du classement des sucres d'orge"><figcaption>Menu du classement des sucres d'orge</figcaption></figure>
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/Classement.png" alt="Le menu du classement des sucres d'orge"><figcaption>Le menu du classement des sucres d'orge</figcaption></figure>
 
 ### 🏰 Les donjons de Noël
 
@@ -132,7 +132,7 @@ Comme lors de l'**événement Black Friday**, des **paliers communautaires** son
 
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuPaliers.png" alt="Accès aux paliers d'achat depuis le menu de Noël"><figcaption>Accès aux paliers d'achat depuis le menu de Noël</figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Evenement/Noel2026/PalierCommunautaire.png" alt="Menu des paliers communautaires"><figcaption>Menu des paliers communautaires</figcaption></figure>
+<figure><img src="../.gitbook/assets/Evenement/Noel2026/PalierCommunautaire.png" alt="Le menu des paliers communautaires"><figcaption>Le menu des paliers communautaires</figcaption></figure>
 
 | **Palier** | **Caisses ouvertes** | **Récompense** |
 | :--------: | :------------------: | -------------- |
