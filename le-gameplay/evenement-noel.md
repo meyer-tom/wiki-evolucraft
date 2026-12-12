@@ -113,7 +113,7 @@ Chaque jour à **18h** et à **21h**, un **nouveau monde** s'ouvre pour le **rai
 <figure><img src="../.gitbook/assets/Evenement/Noel2026/MenuRaid.png" alt="Accès au raid de Noël depuis le menu de Noël"><figcaption>Accès au raid de Noël depuis le menu de Noël</figcaption></figure>
 
 {% hint style="warning" %}
-Tout au long de l'événement, des **petits événements** viendront pimenter les raids : ils les rendront **plus difficiles**, mais rapporteront aussi des **récompenses bonus** !
+Tout au long de l'événement, des **happenings** viendront pimenter les raids : ils les rendront **plus difficiles**, mais rapporteront aussi des **récompenses bonus** !
 {% endhint %}
 
 {% hint style="success" %}
